@@ -1,4 +1,4 @@
-# PC翻墙 - 12月13日20.6M/S|免费Clash节点/V2ray节点/SSR节点/Singbox节点/Shadowrocket节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-13 10:25:45
+# PC翻墙 - 12月20日22.9M/S|免费V2ray节点/Shadowrocket节点/Clash节点/SSR节点/Singbox节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-20 08:49:08
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://pcfanqiang.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://pcfanqiang.github.io/uploads/2026/12/0-20261213.yaml
-- https://pcfanqiang.github.io/uploads/2026/12/1-20261213.yaml
-- https://pcfanqiang.github.io/uploads/2026/12/2-20261213.yaml
-- https://pcfanqiang.github.io/uploads/2026/12/3-20261213.yaml
-- https://pcfanqiang.github.io/uploads/2026/12/4-20261213.yaml
+- https://pcfanqiang.github.io/uploads/2026/12/0-20261220.yaml
+- https://pcfanqiang.github.io/uploads/2026/12/1-20261220.yaml
+- https://pcfanqiang.github.io/uploads/2026/12/2-20261220.yaml
+- https://pcfanqiang.github.io/uploads/2026/12/3-20261220.yaml
+- https://pcfanqiang.github.io/uploads/2026/12/4-20261220.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://pcfanqiang.github.io/uploads/2026/12/0-20261213.txt
-- https://pcfanqiang.github.io/uploads/2026/12/1-20261213.txt
-- https://pcfanqiang.github.io/uploads/2026/12/2-20261213.txt
-- https://pcfanqiang.github.io/uploads/2026/12/3-20261213.txt
-- https://pcfanqiang.github.io/uploads/2026/12/4-20261213.txt
+- https://pcfanqiang.github.io/uploads/2026/12/0-20261220.txt
+- https://pcfanqiang.github.io/uploads/2026/12/1-20261220.txt
+- https://pcfanqiang.github.io/uploads/2026/12/2-20261220.txt
+- https://pcfanqiang.github.io/uploads/2026/12/3-20261220.txt
+- https://pcfanqiang.github.io/uploads/2026/12/4-20261220.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://pcfanqiang.github.io/uploads/2026/12/20261213.json
+- https://pcfanqiang.github.io/uploads/2026/12/20261220.json
 
 ## 更多Clash节点订阅 ：
 
